@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "author": "muhammad jumhur",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "encoder1", "top": 68.9, "left": -183.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "encoder1:CLK", "uno:2", "green", [ "h28.8", "v-163.2", "h259.2" ] ],
+    [ "encoder1:DT", "uno:3", "green", [ "h48", "v-163.1", "h240" ] ],
+    [ "encoder1:VCC", "uno:5V", "red", [ "h48", "v125.2", "h182.4" ] ],
+    [ "encoder1:GND", "uno:GND.3", "black", [ "h28.8", "v135.2", "h220.8" ] ]
+  ],
+  "dependencies": {}
+}
